@@ -1,4 +1,4 @@
-# Hirely — AI Recruitment Assistant
+# Candivault — AI Recruitment Assistant
 
 A clean, modern recruiting workspace for HR teams: manage job openings, track candidates,
 screen resumes against role requirements and keep the pipeline organised.
@@ -17,7 +17,7 @@ screen resumes against role requirements and keep the pipeline organised.
 ## Project structure
 
 ```
-hirely/
+Candivault/
 ├─ client/                       # React application
 │  ├─ src/
 │  │  ├─ components/
